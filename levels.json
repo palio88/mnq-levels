@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "symbol": "MNQ",
+  "display_name": "Micro E-mini Nasdaq-100 (Mar 2027)",
+  "generated_at": "2026-12-14T22:08:00Z",
+  "timezone": "America/Chicago",
+  "session": {"label": "Sun 5 PM → Mon 4 PM CT", "start": "2026-12-13T17:00:00-06:00", "end": "2026-12-14T16:00:00-06:00"},
+  "window": {"label": "From today's report", "start": "2026-12-14T15:00:00-06:00", "end": "2026-12-14T16:00:00-06:00"},
+  "price": {"last": null, "as_of": null, "confirmed": false, "source": "Dec 14 report levels; no fresh price yet"},
+  "last_hour": null,
+  "this_hour_open": null,
+  "bias": {"direction": "neutral", "timeframes": ["4h", "1h"], "summary": "The 4-hour chart is a choppy bounce and the 1-hour is pointing up."},
+  "levels": [
+    {"price": 25917.75, "label": "Friday low", "kind": "prior_low", "strength": "major"},
+    {"price": 26288.5, "label": "Thursday close", "kind": "prior_close", "strength": "minor"},
+    {"price": 26599.0, "label": "Friday close", "kind": "prior_close", "strength": "major"},
+    {"price": 26818.5, "label": "Overnight high", "kind": "overnight_high", "strength": "major"},
+    {"price": 27000.0, "label": "Round number 27,000", "kind": "round_number", "strength": "major"}
+  ],
+  "scenarios": [
+    {"direction": "long", "trigger": {"timeframe": "15m", "condition": "close_above", "price": 26818.5, "label": "Overnight high"}, "target": {"price": 27000.0, "label": "Round number 27,000"}, "text": "15m close above 26,818.50 → long, target 27,000"},
+    {"direction": "short", "trigger": {"timeframe": "15m", "condition": "close_below", "price": 26599.0, "label": "Friday close"}, "target": {"price": 26288.5, "label": "Thursday close"}, "text": "15m close below 26,599 → short, target 26,288.50"},
+    {"direction": "short", "trigger": {"timeframe": "15m", "condition": "close_below", "price": 26288.5, "label": "Thursday close"}, "target": {"price": 25917.75, "label": "Friday low"}, "text": "15m close below 26,288.50 → short, target 25,917.75"}
+  ],
+  "events": [],
+  "notes": ["Seed from the Dec 14 report. The first hourly run replaces it."],
+  "disclaimer": "Reference levels and conditional scenarios only. Not financial advice."
+}
